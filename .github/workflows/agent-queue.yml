@@ -89,7 +89,7 @@ jobs:
 
       - name: Implement
         if: steps.pick.outputs.number != ''
-        uses: anthropics/claude-code-action@cc98b3ae241b0fcfb6a42a2690751afffecb4452 # v1.0.278
+        uses: anthropics/claude-code-action@b316733c35db57a22f891345e735bf74e2ed4ac8 # v1.0.291
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           # The sarifix workflow dispatches this one with GITHUB_TOKEN, so the
